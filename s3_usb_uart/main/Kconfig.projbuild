@@ -1,0 +1,54 @@
+menu "Board LED"
+    config BOARD_LED_ENABLE
+        bool "Enable board LED abstraction"
+        default y
+        help
+            Enables optional board LED support with safe no-op behavior when
+            no LED is available.
+
+    choice BOARD_LED_FORCE_MODE
+        prompt "LED mode"
+        default BOARD_LED_FORCE_NONE
+        depends on BOARD_LED_ENABLE
+        help
+            Force a specific LED backend or use auto-detection.
+
+        config BOARD_LED_FORCE_NONE
+            bool "Auto detect"
+
+        config BOARD_LED_FORCE_GPIO
+            bool "Force GPIO LED"
+
+        config BOARD_LED_FORCE_STRIP
+            bool "Force addressable RGB LED (WS2812/SK6812-compatible)"
+    endchoice
+
+    config BOARD_LED_AUTO_DETECT
+        bool "Enable conservative auto-detect fallback"
+        default y
+        depends on BOARD_LED_ENABLE && BOARD_LED_FORCE_NONE
+        help
+            If enabled, the firmware tries configured pins first and then a
+            minimal set of common defaults.
+
+    config BOARD_LED_GPIO_NUM
+        int "GPIO LED pin"
+        default 2
+        range -1 48
+        depends on BOARD_LED_ENABLE
+        help
+            Set to -1 to disable this candidate.
+
+    config BOARD_LED_GPIO_ACTIVE_LOW
+        bool "GPIO LED active-low"
+        default y
+        depends on BOARD_LED_ENABLE
+
+    config BOARD_LED_STRIP_GPIO_NUM
+        int "Addressable RGB LED data pin"
+        default 48
+        range -1 48
+        depends on BOARD_LED_ENABLE
+        help
+            Set to -1 to disable this candidate.
+endmenu
