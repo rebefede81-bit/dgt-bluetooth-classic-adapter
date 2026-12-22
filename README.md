@@ -8,7 +8,11 @@ supportano le DGT Bluetooth.
 > **Stato del progetto:** funzionante e provato con una DGT USB (chip FTDI), un ESP32-S3-DevKitC-1 (N16R8,
 > due porte USB-C), un ESP32 DevKit con modulo WROOM-32U (CP2102), ESP-IDF v5.5.6 su Windows 11 e
 > l'app Android **MoveAPiece**.
+### Foto del prototipo
 
+![Prototipo 1](docs/p1.jpg)
+![Prototipo 2](docs/p2.jpg)
+![Prototipo 3](docs/p3.jpg)
 ---
 
 ## Indice
