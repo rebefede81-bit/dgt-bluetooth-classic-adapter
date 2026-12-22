@@ -9,7 +9,11 @@ support Bluetooth DGT boards.
 > **Project status:** working and tested with a DGT USB board (FTDI chip), an ESP32-S3-DevKitC-1 (N16R8,
 > two USB-C ports), an ESP32 DevKit with a WROOM-32U module (CP2102), ESP-IDF v5.5.6 on Windows 11, and
 > the **MoveAPiece** Android app.
+### Prototype photos
 
+![Prototype 1](docs/p1.jpg)
+![Prototype 2](docs/p2.jpg)
+![Prototype 3](docs/p3.jpg)
 ---
 
 ## Table of Contents
