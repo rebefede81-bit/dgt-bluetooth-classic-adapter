@@ -1,3 +1,4 @@
+[🇬🇧 Read in English](README.en.md)
 # DGT USB e-Board → Bluetooth Classic
 
 Kit fai-da-te, **senza saldature**, per trasformare una scacchiera elettronica **DGT con collegamento USB**
